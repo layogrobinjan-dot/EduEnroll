@@ -1,0 +1,7 @@
+{
+  "name": "eduenroll",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
